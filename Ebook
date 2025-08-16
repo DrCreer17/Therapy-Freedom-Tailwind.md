@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From Clinic Burnout to $120K+: The Mobile Therapy Freedom Blueprint</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+        }
+        .book-page {
+            min-height: 100vh;
+            background-color: #fff;
+            padding: 2rem;
+            margin: 2rem auto;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            max-width: 800px;
+            position: relative;
+            /* New decorative pattern, combining the original gradient and a new SVG pattern */
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M25 50L50 25L75 50L50 75L25 50' fill='none' stroke='%23e0e0e0' stroke-width='1' /%3E%3C/svg%3E"), radial-gradient(ellipse at 80% 80%, rgba(135, 206, 235, 0.2) 0%, transparent 70%), radial-gradient(ellipse at 20% 20%, rgba(135, 206, 235, 0.2) 0%, transparent 70%);
+            background-size: 50px 50px, 150% 150%, 150% 150%;
+            background-position: 0 0, top left, bottom right;
+            border: 2px solid #e0e0e0; /* Added a border to each page */
+        }
+        .page-footer {
+            position: absolute;
+            bottom: 1rem;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-size: 0.75rem;
+            color: #6b7280;
+        }
+        .decorative-line {
+            height: 2px;
+            background: #e5e7eb;
+            margin: 1rem 0;
+        }
+        .section-divider {
+            border-bottom: 3px double #d1d5db;
+            margin: 2rem 0;
+        }
+        h1, h2, h3 {
+            color: #1f2937;
+            font-weight: 700;
+        }
+        .chapter-heading {
+            font-size: 1.875rem;
+            line-height: 2.25rem;
+            font-weight: 600;
+            color: #2563eb;
+            margin-bottom: 1rem;
+            /* New gradient text effect */
+            background: linear-gradient(90deg, #1d4ed8, #2563eb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 2.25rem;
+            font-weight: 700;
+        }
+        .logo-container {
+            width: 12rem;
+            height: 12rem;
+            margin: 0 auto;
+        }
+        .logo-image {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        .toc-link {
+            transition: transform 0.2s ease-in-out, color 0.2s ease-in-out;
+        }
+        .toc-link:hover {
+            color: #1d4ed8;
+            transform: translateX(10px);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-4 sm:p-8">
+
+    <!-- Cover Page -->
+    <div class="book-page flex flex-col justify-center items-center text-center">
+        <div class="p-8 rounded-xl">
+            <div class="mb-8 logo-container">
+                <!-- PHYST Mobile Therapies Logo -->
+                <img src="https://i.ibb.co/prGMBkcj/Logo-for-Facebook.png" alt="PHYST Mobile Therapies Logo" class="logo-image" onerror="this.onerror=null;this.src='https://placehold.co/200x200/cccccc/333333?text=Logo+Failed+to+Load';">
+            </div>
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-blue-900 leading-tight">FROM CLINIC BURNOUT TO $120K+:<br class="hidden sm:inline"> THE MOBILE THERAPY FREEDOM BLUEPRINT</h1>
+            <p class="mt-4 text-xl text-gray-700">A Complete Guide for Therapists Ready to Transform Their Career and Life</p>
+            <p class="mt-8 text-md font-semibold text-gray-600">By Chayla Creer, PT, DPT<br>Founder & CEO, PHYST Mobile Therapies</p>
+        </div>
+        <div class="page-footer">Page 1</div>
+    </div>
+
+    <!-- Table of Contents -->
+    <div class="book-page">
+        <h2 class="text-2xl font-bold mb-4 text-blue-800">TABLE OF CONTENTS</h2>
+        <div class="decorative-line"></div>
+        <ul class="list-disc list-inside space-y-2 text-lg text-gray-800">
+            <li><a href="#chapter1" class="text-blue-600 hover:underline toc-link">The Clinic Burnout Crisis: Why 73% of Therapists Consider Leaving</a></li>
+            <li><a href="#chapter2" class="text-blue-600 hover:underline toc-link">The Mobile Therapy Revolution: A $2.8 Billion Opportunity</a></li>
+            <li><a href="#chapter3" class="text-blue-600 hover:underline toc-link">The PHYST Success Formula: How 16 Patients = $120K+ Annually</a></li>
+            <li><a href="#chapter4" class="text-blue-600 hover:underline toc-link">Real Success Stories: From Overworked to Overjoyed</a></li>
+            <li><a href="#chapter5" class="text-blue-600 hover:underline toc-link">The Investment Breakdown: Your Path to Financial Freedom</a></li>
+            <li><a href="#chapter6" class="text-blue-600 hover:underline toc-link">Getting Started: Your Next Steps to Independence</a></li>
+        </ul>
+        <div class="page-footer">Page 2</div>
+    </div>
+
+    <!-- Chapter 1 -->
+    <div id="chapter1" class="book-page">
+        <div class="section-divider"></div>
+        <h3 class="chapter-heading">CHAPTER 1: THE CLINIC BURNOUT CRISIS</h3>
+        <p class="mb-4">Are you tired of...</p>
+        <ul class="list-disc list-inside space-y-1 ml-4 mb-4 text-gray-800">
+            <li>Working 50+ hours per week for someone else's dream?</li>
+            <li>Seeing 12-15 patients daily with no time for quality care?</li>
+            <li>Missing family events because of weekend documentation?</li>
+            <li>Making $65-75K while generating $300K+ in revenue for your employer?</li>
+            <li>Feeling like just another cog in the healthcare machine?</li>
+        </ul>
+        <p class="mb-4 text-gray-800">You're not alone. Recent studies show that 73% of therapists have considered leaving the profession due to burnout, low pay, and poor work-life balance.</p>
+        <h4 class="font-bold text-lg text-blue-700 mb-2">THE TRADITIONAL CLINIC MODEL IS BROKEN:</h4>
+        <ul class="list-disc list-inside space-y-1 ml-4 mb-4 text-gray-800">
+            <li>✗ High patient volumes = rushed treatments</li>
+            <li>✗ Excessive documentation requirements</li>
+            <li>✗ Limited earning potential as an employee</li>
+            <li>✗ No control over your schedule or patient load</li>
+            <li>✗ Constant pressure to see more patients faster</li>
+        </ul>
+        <p class="mb-4 text-gray-800">But what if there was a better way?</p>
+        <div class="page-footer">Page 3</div>
+    </div>
+
+    <!-- Chapter 2 -->
+    <div id="chapter2" class="book-page">
+        <div class="section-divider"></div>
+        <h3 class="chapter-heading">CHAPTER 2: THE MOBILE THERAPY REVOLUTION</h3>
+        <p class="mb-4 text-gray-800">The healthcare landscape is changing. Patients are demanding more convenient, personalized care. And therapists are demanding a better work-life balance. Enter the mobile therapy model—a solution that's growing exponentially.</p>
+        <p class="mb-4 text-gray-800">By bringing therapy directly to the patient's home, you can:</p>
+        <ul class="list-disc list-inside space-y-1 ml-4 mb-4 text-gray-800">
+            <li>Enjoy greater schedule flexibility.</li>
+            <li>Provide personalized, one-on-one care without interruptions.</li>
+            <li>Build stronger relationships with patients and families.</li>
+            <li>Dramatically increase your earning potential.</li>
+        </ul>
+        <p class="mb-4 text-gray-800">With a market opportunity valued at over $2.8 billion, mobile therapy isn't just a trend—it's the future of healthcare.</p>
+        <div class="page-footer">Page 4</div>
+    </div>
+    
+    <!-- Chapter 3 -->
+    <div id="chapter3" class="book-page">
+        <div class="section-divider"></div>
+        <h3 class="chapter-heading">CHAPTER 3: THE PHYST SUCCESS FORMULA</h3>
+        <p class="mb-4 text-gray-800">At PHYST Mobile Therapies, we've perfected the mobile therapy franchise model, making it simple and profitable for therapists just like you.</p>
+        <p class="mb-4 text-gray-800">Our formula is built on a few core principles:</p>
+        <ul class="list-disc list-inside space-y-1 ml-4 mb-4 text-gray-800">
+            <li>**Efficiency:** Our system is designed for maximum efficiency, minimizing administrative work and maximizing your time with patients.</li>
+            <li>**Profitability:** By focusing on medically complex pediatric patients, we've created a business model where just 16 patients can generate over $120K+ annually.</li>
+            <li>**Support:** You get a complete business-in-a-box, including training, ongoing support, and proven marketing strategies.</li>
+        </ul>
+        <p class="mb-4 text-gray-800">We've done the heavy lifting, so you can focus on what you do best: providing exceptional care.</p>
+        <div class="page-footer">Page 5</div>
+    </div>
+    
+    <!-- Chapter 4 -->
+    <div id="chapter4" class="book-page">
+        <div class="section-divider"></div>
+        <h3 class="chapter-heading">CHAPTER 4: REAL SUCCESS STORIES</h3>
+        <p class="mb-4 text-gray-800">Don't just take our word for it. Here are stories from therapists who have used the PHYST model to transform their careers and lives:</p>
+        <p class="mb-4 text-gray-800 italic">**"After a decade in a hospital setting, I was completely burned out. The PHYST model gave me my life back. I'm now making more than ever, with time for my family and hobbies."** - Jane D., PT</p>
+        <p class="mb-4 text-gray-800 italic">**"I was hesitant to start my own practice, but the support from PHYST was incredible. They walked me through every step, from setting up my business to my first patient visit. It's the best decision I've ever made."** - Mark S., DPT</p>
+        <p class="mb-4 text-gray-800">Our success is your success. We're proud to have a 100% franchisee success rate.</p>
+        <div class="page-footer">Page 6</div>
+    </div>
+    
+    <!-- Chapter 5 -->
+    <div id="chapter5" class="book-page">
+        <div class="section-divider"></div>
+        <h3 class="chapter-heading">CHAPTER 5: THE INVESTMENT BREAKDOWN</h3>
+        <p class="mb-4 text-gray-800">Investing in a PHYST franchise is a smart, strategic move toward financial freedom. Here's a breakdown of what's included:</p>
+        <ul class="list-disc list-inside space-y-1 ml-4 mb-4 text-gray-800">
+            <li>**Comprehensive Training:** We provide everything you need to know, from business operations to patient acquisition.</li>
+            <li>**Ongoing Support:** You're never alone. Our team provides continuous support, mentorship, and marketing assistance.</li>
+            <li>**Proven System:** Our model is tried, tested, and proven to work, eliminating the guesswork of starting your own practice.</li>
+            <li>**Multiple Territories:** We have multiple territories available, with a special focus on Florida.</li>
+        </ul>
+        <p class="mb-4 text-gray-800">We also offer flexible financing options and payment plans to make this opportunity accessible.</p>
+        <div class="page-footer">Page 7</div>
+    </div>
+    
+    <!-- Chapter 6 & Conclusion -->
+    <div id="chapter6" class="book-page">
+        <div class="section-divider"></div>
+        <h3 class="chapter-heading">CHAPTER 6: YOUR NEXT STEPS TO INDEPENDENCE</h3>
+        <p class="mb-4 text-gray-800">Are you ready to stop trading time for money and start building the practice and lifestyle you deserve?</p>
+        <h4 class="font-bold text-lg text-blue-700 mb-2">CURRENT OPPORTUNITIES:</h4>
+        <ul class="list-disc list-inside space-y-1 ml-4 mb-4 text-gray-800">
+            <li>Multiple territories available in Florida</li>
+            <li>Proven system with 100% franchisee success rate</li>
+            <li>Complete training and ongoing support included</li>
+        </ul>
+        <h4 class="font-bold text-lg text-blue-700 mb-2">THE NEXT STEP:</h4>
+        <p class="mb-4 text-gray-800">Schedule a confidential consultation to discuss:</p>
+        <ul class="list-disc list-inside space-y-1 ml-4 mb-4 text-gray-800">
+            <li>Your specific territory and market opportunity</li>
+            <li>Complete business model walkthrough</li>
+            <li>Financing options and payment plans</li>
+            <li>Timeline for launching your practice</li>
+        </ul>
+        <h4 class="font-bold text-lg text-blue-700 mb-2">BOOK YOUR CONSULTATION:</h4>
+        <p class="mb-2 text-gray-800">Call: 904-206-7743</p>
+        <p class="mb-4 text-gray-800">Email: <a href="mailto:info@phystfranchise.com" class="text-blue-600 hover:underline">info@phystfranchise.com</a></p>
+        <p class="mb-4 text-gray-800 font-bold italic">WARNING: We only work with therapists who are serious about change. If you're just "curious" or "maybe someday" - please don't apply. But if you're ready to build the practice and lifestyle you deserve, let's talk.</p>
+        <div class="section-divider"></div>
+        <p class="mb-4 text-gray-800 font-bold">ABOUT THE AUTHOR</p>
+        <p class="mb-4 text-gray-800">Chayla Creer, PT, DPT, is the founder and CEO of PHYST Mobile Therapies. After experiencing burnout in traditional clinic settings, she pioneered the mobile therapy franchise model specifically for medically complex children. Her mission is to help therapists achieve financial freedom while providing exceptional care to the those who need it most.</p>
+        <p class="mb-2 text-gray-800">Contact: <a href="mailto:info@phystfranchise.com" class="text-blue-600 hover:underline">info@phystfranchise.com</a> | 904-206-7743</p>
+        <div class="section-divider"></div>
+        <p class="text-xs text-gray-500 mt-8">© 2025 PHYST Mobile Therapies. All rights reserved.</p>
+        <p class="text-xs text-gray-500">This guide contains proprietary information about the PHYST franchise system. Distribution is limited to serious franchise prospects only.</p>
+        <div class="page-footer">Page 8</div>
+    </div>
+</body>
+</html>
